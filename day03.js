@@ -24,3 +24,15 @@ console.log("Hello World".slice(-5)) // "World"
 
 // i also studied abou {stack and heap memory} work in javascript and how primitive data types are stored in stack memory and non-primitive data types are stored in heap memory. I also learned about the difference between primitive and non-primitive data types and how they are passed by value and reference respectively.
 
+let variable1 = 10; // primitive data type
+let variable2 = variable1;  // variable2 is a copy of variable1, both are stored in stack memory
+variable2 = 20;
+console.log(variable1); // 10
+console.log(variable2); // 20
+
+const array1 = [1, 2, 3]; // non-primitive data type
+let array2 = array1;  
+// array2 is a reference to array1, both are stored in heap memory
+array2.push(4);
+console.log(array1); // [1, 2, 3, 4]
+console.log(array2); // [1, 2, 3, 4]

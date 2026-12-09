@@ -35,3 +35,4 @@ console.log(count)
 
 // comparing the values of different types
 console.log(false>=null)
+
